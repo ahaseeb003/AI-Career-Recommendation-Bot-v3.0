@@ -100,7 +100,7 @@
 
 ```bash
 # Clone or download this repository
-git clone https://github.com/your-repo/ai-career-bot-fixed.git
+git clone https://https://github.com/ahaseeb003/AI-Career-Recommendation-Bot-v3.0
 cd ai-career-bot-fixed
 ```
 
